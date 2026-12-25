@@ -1,6 +1,7 @@
 {
     "name": "w3code/w3c-aiconnector",
     "description": "Connector to different AI models",
+    "homepage": "https://www.w3code.tn/",
     "type": "typo3-cms-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
